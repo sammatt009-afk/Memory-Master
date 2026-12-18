@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Master | Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="logo">MEMORY<span>MASTER</span></a>
+    <a href="index.html" class="back-link">← BACK HOME</a>
+</header>
+
+<main class="game-container">
+
+    <div class="game-heading">
+        <div>
+            <p class="eyebrow">MEMORY CHALLENGE</p>
+            <h1>Level <span id="level">1</span></h1>
+            <p id="difficultyLabel">Easy Mode</p>
+        </div>
+
+        <button class="outline-button" onclick="restartGame()">
+            ↻ Restart
+        </button>
+    </div>
+
+    <section class="game-stats">
+        <div class="game-stat">
+            <span>TIME</span>
+            <h2 id="timer">00:00</h2>
+        </div>
+
+        <div class="game-stat">
+            <span>MOVES</span>
+            <h2 id="moves">0</h2>
+        </div>
+
+        <div class="game-stat">
+            <span>MATCHED</span>
+            <h2 id="matched">0/8</h2>
+        </div>
+
+        <div class="game-stat">
+            <span>SCORE</span>
+            <h2 id="score">0</h2>
+        </div>
+    </section>
+
+    <div class="progress-container">
+        <div class="progress-track">
+            <div id="progressBar" class="progress-fill"></div>
+        </div>
+    </div>
+
+    <section id="gameBoard" class="game-board"></section>
+
+    <div class="game-message" id="gameMessage">
+        <p>Find all matching pairs to complete the level.</p>
+    </div>
+
+    <div class="game-actions">
+        <button class="outline-button" onclick="restartGame()">
+            Restart Game
+        </button>
+        <a href="index.html" class="text-link">Exit to Home</a>
+    </div>
+
+</main>
+
+<div class="modal" id="winModal">
+    <div class="modal-content">
+        <div class="win-icon">★</div>
+        <p class="eyebrow">LEVEL COMPLETED</p>
+        <h2>Excellent Work!</h2>
+        <p>You matched every pair.</p>
+
+        <div class="result-grid">
+            <div>
+                <span>YOUR SCORE</span>
+                <h3 id="finalScore">0</h3>
+            </div>
+            <div>
+                <span>YOUR MOVES</span>
+                <h3 id="finalMoves">0</h3>
+            </div>
+            <div>
+                <span>YOUR TIME</span>
+                <h3 id="finalTime">00:00</h3>
+            </div>
+        </div>
+
+        <button class="gold-button" onclick="nextLevel()">
+            NEXT LEVEL →
+        </button>
+        <a href="index.html" class="text-link">Return Home</a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
